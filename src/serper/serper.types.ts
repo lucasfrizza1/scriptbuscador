@@ -16,6 +16,11 @@ export interface SerperOrganicResult {
   sitelinks?: Array<{ title: string; link: string }>;
 }
 
+export interface SerperQueryFailure {
+  query: string;
+  reason: string;
+}
+
 export interface SerperSearchResponse {
   searchParameters: SerperSearchParams & { type: string; engine?: string };
   organic: SerperOrganicResult[];

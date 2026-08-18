@@ -52,4 +52,14 @@ export class SearchOptionsDto {
   @IsBoolean()
   @Type(() => Boolean)
   includeOrganic?: boolean;
+
+  /**
+   * Guarda el run en data/runs/ y lo compara contra el anterior para
+   * darte los deltas de posicion. Por defecto true en /rankings/dictionary
+   * (que es el que corres periodicamente) y false en el resto.
+   */
+  @IsOptional()
+  @IsBoolean()
+  @Type(() => Boolean)
+  saveSnapshot?: boolean;
 }

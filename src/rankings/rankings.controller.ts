@@ -1,15 +1,32 @@
-import { BadRequestException, Body, Controller, Post } from '@nestjs/common';
+import {
+  BadRequestException,
+  Body,
+  Controller,
+  Get,
+  NotFoundException,
+  Param,
+  Post,
+} from '@nestjs/common';
 import { RankingsService } from './rankings.service';
+import { HistoryService } from './history.service';
 import { SitemapService } from '../sitemap/sitemap.service';
+import { KeywordMapService } from '../keyword-map/keyword-map.service';
+import { estimateCreditsForNum } from '../serper/serper.service';
 import { CheckUrlDto } from './dto/check-url.dto';
 import { CheckUrlsDto } from './dto/check-urls.dto';
 import { CheckAllDto } from './dto/check-all.dto';
+import { CheckDictionaryDto } from './dto/check-dictionary.dto';
+
+/** El tracking periodico mide del 1 al 100, no solo la primera pagina. */
+const DICTIONARY_DEFAULT_NUM = 100;
 
 @Controller('rankings')
 export class RankingsController {
   constructor(
     private readonly rankingsService: RankingsService,
     private readonly sitemapService: SitemapService,
+    private readonly keywordMap: KeywordMapService,
+    private readonly history: HistoryService,
   ) {}
 
   /**
@@ -57,5 +74,73 @@ export class RankingsController {
       );
     }
     return this.rankingsService.checkShared(urls, dto.queries, dto);
+  }
+
+  /**
+   * Devuelve el diccionario pagina -> queries y cuanto costaria correrlo.
+   * GET /rankings/dictionary
+   */
+  @Get('dictionary')
+  getDictionary() {
+    const entries = this.keywordMap.getAll();
+    const uniqueFirst = new Set(entries.map((e) => e.queries[0])).size;
+    const uniqueAll = new Set(entries.flatMap((e) => e.queries)).size;
+
+    return {
+      totalPages: entries.length,
+      totalQueries: this.keywordMap.totalQueries(),
+      creditsIfOneQueryPerPage: uniqueFirst * estimateCreditsForNum(DICTIONARY_DEFAULT_NUM),
+      creditsIfAllQueries: uniqueAll * estimateCreditsForNum(DICTIONARY_DEFAULT_NUM),
+      entries,
+    };
+  }
+
+  /**
+   * Corre el tracking sobre el diccionario. Este es el endpoint que
+   * corres periodicamente para medir posiciones.
+   * POST /rankings/dictionary
+   * { "queriesPerUrl": 1, "dryRun": true }
+   */
+  @Post('dictionary')
+  checkDictionary(@Body() dto: CheckDictionaryDto) {
+    const items = this.keywordMap.select({
+      queriesPerUrl: dto.queriesPerUrl ?? 1,
+      urlPrefix: dto.urlPrefix,
+    });
+
+    if (items.length === 0) {
+      throw new BadRequestException(
+        dto.urlPrefix
+          ? `Ninguna pagina del diccionario coincide con el prefijo "${dto.urlPrefix}"`
+          : 'El diccionario esta vacio. Generalo con: node scripts/generate-keyword-map.js',
+      );
+    }
+
+    return this.rankingsService.checkItems(items, {
+      ...dto,
+      num: dto.num ?? DICTIONARY_DEFAULT_NUM,
+      saveSnapshot: dto.saveSnapshot ?? true,
+    });
+  }
+
+  /**
+   * Historial de runs guardados (los que corriste con saveSnapshot).
+   * GET /rankings/history
+   */
+  @Get('history')
+  getHistory() {
+    const runs = this.history.list();
+    return { total: runs.length, runs };
+  }
+
+  /**
+   * Un run completo por id.
+   * GET /rankings/history/2026-08-17T14-30-00-000Z
+   */
+  @Get('history/:runId')
+  getHistoryRun(@Param('runId') runId: string) {
+    const run = this.history.getRun(runId);
+    if (!run) throw new NotFoundException(`No existe el run "${runId}"`);
+    return run;
   }
 }

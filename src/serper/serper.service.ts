@@ -8,7 +8,11 @@ import { HttpService } from '@nestjs/axios';
 import { AxiosError } from 'axios';
 import { firstValueFrom } from 'rxjs';
 import { AppConfig } from '../config/configuration';
-import { SerperSearchParams, SerperSearchResponse } from './serper.types';
+import {
+  SerperQueryFailure,
+  SerperSearchParams,
+  SerperSearchResponse,
+} from './serper.types';
 
 const SERPER_SEARCH_URL = 'https://google.serper.dev/search';
 const MAX_RETRIES = 2;
@@ -110,25 +114,57 @@ export class SerperService {
   /**
    * Ejecuta varias queries respetando un limite de concurrencia
    * para no disparar 200 requests en simultaneo contra la API.
+   *
+   * Una query que falla NO tumba el run completo: se registra en
+   * `failed` y el resto sigue. Con 700+ busquedas es normal que alguna
+   * devuelva 429/500, y perder todo el lote (y los creditos ya gastados)
+   * por una sola no tiene sentido.
    */
   async searchMany(
     queries: SerperSearchParams[],
-  ): Promise<Map<string, SerperSearchResponse>> {
+  ): Promise<{
+    results: Map<string, SerperSearchResponse>;
+    failed: SerperQueryFailure[];
+  }> {
+    // Sin API key todas las requests vuelven 401. Cortamos antes de
+    // disparar 250+ requests condenadas y llenar el log de errores.
+    if (!this.serperConfig.apiKey) {
+      throw new InternalServerErrorException(
+        'SERPER_API_KEY no esta configurada. Crea un archivo .env en la raiz ' +
+          'del proyecto (copia .env.example) y pone tu API key de serper.dev.',
+      );
+    }
+
     const concurrency = Math.max(1, this.serperConfig.concurrency);
     const results = new Map<string, SerperSearchResponse>();
+    const failed: SerperQueryFailure[] = [];
     const queue = [...queries];
 
     const workers = Array.from({ length: concurrency }, async () => {
       let item: SerperSearchParams | undefined;
       // eslint-disable-next-line no-cond-assign
       while ((item = queue.shift())) {
-        const response = await this.search(item);
-        results.set(this.cacheKey(item), response);
+        try {
+          const response = await this.search(item);
+          results.set(this.cacheKey(item), response);
+        } catch (err) {
+          failed.push({
+            query: item.q,
+            reason: err instanceof Error ? err.message : String(err),
+          });
+        }
       }
     });
 
     await Promise.all(workers);
-    return results;
+
+    if (failed.length > 0) {
+      this.logger.warn(
+        `${failed.length}/${queries.length} busquedas fallaron y quedaron sin datos`,
+      );
+    }
+
+    return { results, failed };
   }
 
   cacheKey(params: SerperSearchParams): string {
