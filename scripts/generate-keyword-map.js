@@ -197,7 +197,7 @@ function modelQueries(slug) {
 
   // La query principal es el nombre del modelo pelado: es como la busca
   // la gente y es la keyword por la que esa pagina tiene que rankear.
-  return [full, `${full} 0km`, `moto ${full} en cuotas`];
+  return [full, `${full} 0km`, `moto ${full} en cuotas`, `${full} motozuni`];
 }
 
 /** /motos/zanella -> categoria por marca */

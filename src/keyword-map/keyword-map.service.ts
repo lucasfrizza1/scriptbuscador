@@ -40,9 +40,9 @@ export class KeywordMapService implements OnModuleInit {
   }
 
   /**
-   * Recorta cada pagina a sus primeras N queries. La primera query del
-   * diccionario es siempre la mas representativa, asi que queriesPerUrl:1
-   * te da la foto mas barata sin perder la keyword principal.
+   * Recorta cada pagina a sus ultimas N queries. queriesPerUrl:1 (el
+   * default de /rankings/dictionary) te da asi la ultima query cargada
+   * para esa pagina (ej. la variante "... motozuni").
    */
   select(opts: { queriesPerUrl?: number; urlPrefix?: string } = {}): KeywordMapEntry[] {
     const limit = opts.queriesPerUrl;
@@ -50,7 +50,7 @@ export class KeywordMapService implements OnModuleInit {
       .filter((e) => !opts.urlPrefix || e.url.startsWith(opts.urlPrefix))
       .map((e) => ({
         url: e.url,
-        queries: limit && limit > 0 ? e.queries.slice(0, limit) : e.queries,
+        queries: limit && limit > 0 ? e.queries.slice(-limit) : e.queries,
       }))
       .filter((e) => e.queries.length > 0);
   }

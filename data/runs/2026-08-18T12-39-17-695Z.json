@@ -1,0 +1,4923 @@
+{
+  "meta": {
+    "runId": "2026-08-18T12-39-17-695Z",
+    "timestamp": "2026-08-18T12:39:17.695Z",
+    "totalUrls": 253,
+    "totalQueriesRequested": 253,
+    "uniqueSearchesExecuted": 252,
+    "estimatedCredits": 504,
+    "gl": "ar",
+    "hl": "es",
+    "location": "Buenos Aires, Buenos Aires, Argentina",
+    "num": 100,
+    "dryRun": false,
+    "failedSearches": 0
+  },
+  "summary": {
+    "urlsTracked": 253,
+    "urlsRanking": 113,
+    "urlsNotRanking": 140,
+    "averageBestPosition": 3.5,
+    "distribution": {
+      "top3": 74,
+      "top10": 113,
+      "top20": 113,
+      "top50": 113,
+      "top100": 113,
+      "notFound": 140
+    },
+    "queriesRankingWithWrongUrl": 45
+  },
+  "results": [
+    {
+      "url": "https://motozuni.com",
+      "bestPosition": 1,
+      "bestQuery": "motozuni",
+      "queries": [
+        {
+          "query": "motozuni",
+          "found": true,
+          "position": 1,
+          "matchedUrl": "https://motozuni.com/",
+          "totalOrganicResults": 7,
+          "domainBestPosition": 1,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "comprar moto 0km",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 7,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/credito-dni",
+      "bestPosition": 7,
+      "bestQuery": "comprar moto sin veraz",
+      "queries": [
+        {
+          "query": "comprar moto sin veraz",
+          "found": true,
+          "position": 7,
+          "matchedUrl": "https://motozuni.com/credito-dni",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 7,
+          "domainBestUrl": "https://motozuni.com/credito-dni"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "donde comprar motos en buenos aires",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 8,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/nosotros",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motozuni opiniones",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 6,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/trabaja-con-nosotros",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "empleo venta de motos",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/cuenta-dni",
+      "bestPosition": 9,
+      "bestQuery": "promocion cuenta dni moto",
+      "queries": [
+        {
+          "query": "promocion cuenta dni moto",
+          "found": true,
+          "position": 9,
+          "matchedUrl": "https://motozuni.com/cuenta-dni",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/cuenta-dni"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/ameport",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "ameport",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/tiendabna",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "banco nacion motos cuotas",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/110acredito",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "financiacion moto 110cc",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/bajaj",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "bajaj 0km precio",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/motos/bajaj"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/bajoconsumo",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "moto economica de consumo",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/preciomoto110hoy",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "precio moto 110cc 0km",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motoautomatica",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "moto sin cambios automatica",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motodelivery",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "moto delivery precio",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motosparamujer",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "mejor moto para mujer",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motosparatrabajar",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "moto de trabajo precio",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motozunicerca",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "local de motos cerca",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/preciomotohoy",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "lista de precios motos 0km",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/zanella",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella 0km precio",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/zunibenelli",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "benelli 0km precio",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motobarata",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motos baratas en cuotas",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sorteo",
+      "bestPosition": 1,
+      "bestQuery": "motozuni sorteo",
+      "queries": [
+        {
+          "query": "motozuni sorteo",
+          "found": true,
+          "position": 1,
+          "matchedUrl": "https://motozuni.com/sorteo",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 1,
+          "domainBestUrl": "https://motozuni.com/sorteo"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/faq",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "preguntas frecuentes compra de moto",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/bajaj",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario bajaj",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/benelli",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario benelli",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/cfmoto",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario cfmoto",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/corven",
+      "bestPosition": 8,
+      "bestQuery": "concesionario corven",
+      "queries": [
+        {
+          "query": "concesionario corven",
+          "found": true,
+          "position": 8,
+          "matchedUrl": "https://motozuni.com/motos/corven",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 8,
+          "domainBestUrl": "https://motozuni.com/motos/corven"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/gilera",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario gilera",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/ika",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario ika",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/keeway",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario keeway",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/keller",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario keller",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/kymco",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario kymco",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/mondial",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario mondial",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/motomel",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario motomel",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/siam",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario siam",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/suzuki",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario suzuki",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/tvs",
+      "bestPosition": 9,
+      "bestQuery": "concesionario tvs",
+      "queries": [
+        {
+          "query": "concesionario tvs",
+          "found": true,
+          "position": 9,
+          "matchedUrl": "https://motozuni.com/motos/tvs",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/motos/tvs"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/zanella",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario zanella",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/sym",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "concesionario sym",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/econo",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motos baratas 0km",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/scooter",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "comprar scooter",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/calle",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motos urbanas 0km",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": 8,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/enduro",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "enduro 0km argentina",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/utilitario",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "moto utilitaria para trabajo",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "venta de motos zona norte",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "venta de motos zona sur",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-oeste",
+      "bestPosition": 7,
+      "bestQuery": "venta de motos zona oeste",
+      "queries": [
+        {
+          "query": "venta de motos zona oeste",
+          "found": true,
+          "position": 7,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-oeste",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 7,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-oeste"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-caba",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "venta de motos caba",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/tigre",
+      "bestPosition": 5,
+      "bestQuery": "venta de motos tigre",
+      "queries": [
+        {
+          "query": "venta de motos tigre",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-norte/tigre",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-norte/tigre"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-caba/caba",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "venta de motos caba",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/avellaneda",
+      "bestPosition": 3,
+      "bestQuery": "venta de motos avellaneda",
+      "queries": [
+        {
+          "query": "venta de motos avellaneda",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-sur/avellaneda",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-sur/avellaneda"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/la-plata",
+      "bestPosition": 9,
+      "bestQuery": "venta de motos la plata",
+      "queries": [
+        {
+          "query": "venta de motos la plata",
+          "found": true,
+          "position": 9,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-sur/la-plata",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-sur/la-plata"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/lanus-oeste",
+      "bestPosition": 3,
+      "bestQuery": "venta de motos lanus oeste",
+      "queries": [
+        {
+          "query": "venta de motos lanus oeste",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-sur/lanus-oeste",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-sur/lanus-oeste"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/lomas-de-zamora",
+      "bestPosition": 3,
+      "bestQuery": "venta de motos lomas de zamora",
+      "queries": [
+        {
+          "query": "venta de motos lomas de zamora",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-sur/lomas-de-zamora",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-sur/lomas-de-zamora"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/luis-guillon",
+      "bestPosition": 3,
+      "bestQuery": "venta de motos luis guillon",
+      "queries": [
+        {
+          "query": "venta de motos luis guillon",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-sur/luis-guillon",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-sur/luis-guillon"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/monte-grande",
+      "bestPosition": 1,
+      "bestQuery": "venta de motos monte grande",
+      "queries": [
+        {
+          "query": "venta de motos monte grande",
+          "found": true,
+          "position": 1,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-sur/monte-grande",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 1,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-sur/monte-grande"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/quilmes-oeste",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "venta de motos quilmes oeste",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-sur/quilmes-centro"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/san-fernando",
+      "bestPosition": 5,
+      "bestQuery": "venta de motos san fernando",
+      "queries": [
+        {
+          "query": "venta de motos san fernando",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-norte/san-fernando",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-norte/san-fernando"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-oeste/san-justo",
+      "bestPosition": 3,
+      "bestQuery": "venta de motos san justo",
+      "queries": [
+        {
+          "query": "venta de motos san justo",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-oeste/san-justo",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-oeste/san-justo"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/san-martin",
+      "bestPosition": 3,
+      "bestQuery": "venta de motos san martin",
+      "queries": [
+        {
+          "query": "venta de motos san martin",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-norte/san-martin",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-norte/san-martin"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/sarandi",
+      "bestPosition": 4,
+      "bestQuery": "venta de motos sarandi",
+      "queries": [
+        {
+          "query": "venta de motos sarandi",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-sur/sarandi",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-sur/sarandi"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-caba/palermo",
+      "bestPosition": 6,
+      "bestQuery": "venta de motos palermo",
+      "queries": [
+        {
+          "query": "venta de motos palermo",
+          "found": true,
+          "position": 6,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-caba/palermo",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 6,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-caba/palermo"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/quilmes-centro",
+      "bestPosition": 1,
+      "bestQuery": "venta de motos quilmes centro",
+      "queries": [
+        {
+          "query": "venta de motos quilmes centro",
+          "found": true,
+          "position": 1,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-sur/quilmes-centro",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 1,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-sur/quilmes-centro"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/lanus-zanella",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motos lanus",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/motozuni-bajaj",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motozuni bajaj",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 1,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/vicente-lopez",
+      "bestPosition": 5,
+      "bestQuery": "venta de motos vicente lopez",
+      "queries": [
+        {
+          "query": "venta de motos vicente lopez",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-norte/vicente-lopez",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-norte/vicente-lopez"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-oeste/benelli-store",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "benelli buenos aires",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/san-miguel",
+      "bestPosition": 3,
+      "bestQuery": "venta de motos san miguel",
+      "queries": [
+        {
+          "query": "venta de motos san miguel",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-norte/san-miguel",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-norte/san-miguel"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/campana",
+      "bestPosition": 6,
+      "bestQuery": "venta de motos campana",
+      "queries": [
+        {
+          "query": "venta de motos campana",
+          "found": true,
+          "position": 6,
+          "matchedUrl": "https://motozuni.com/sucursales/zona-norte/campana",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 6,
+          "domainBestUrl": "https://motozuni.com/sucursales/zona-norte/campana"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-boxer-ct-100",
+      "bestPosition": 5,
+      "bestQuery": "bajaj boxer ct 100 motozuni",
+      "queries": [
+        {
+          "query": "bajaj boxer ct 100 motozuni",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/motos/modelo/bajaj-boxer-ct-100",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/bajaj-boxer-ct-100"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-energy-110-rt",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "corven energy 110 rt motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-mirage-110-rt"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-mirage-110-rt",
+      "bestPosition": 3,
+      "bestQuery": "corven mirage 110 rt motozuni",
+      "queries": [
+        {
+          "query": "corven mirage 110 rt motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/corven-mirage-110-rt",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-mirage-110-rt"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-energy-110-tuning",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "corven energy 110 tuning motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-energy-110-ad",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "corven energy 110 ad motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-energy-110-tuning"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-mirage-110-ad",
+      "bestPosition": 2,
+      "bestQuery": "corven mirage 110 ad motozuni",
+      "queries": [
+        {
+          "query": "corven mirage 110 ad motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/corven-mirage-110-ad",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-mirage-110-ad"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smash-110-automatica",
+      "bestPosition": 3,
+      "bestQuery": "gilera smash 110 automatica motozuni",
+      "queries": [
+        {
+          "query": "gilera smash 110 automatica motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/gilera-smash-110-automatica",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/gilera-smash-110-automatica"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smash-110-vs-full",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "gilera smash 110 vs full motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smash-110-vs",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "gilera smash 110 vs motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smash-110-tuning",
+      "bestPosition": 3,
+      "bestQuery": "gilera smash 110 tuning motozuni",
+      "queries": [
+        {
+          "query": "gilera smash 110 tuning motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/gilera-smash-110-tuning",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/gilera-smash-110-tuning"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smash-110-r-tuning",
+      "bestPosition": 4,
+      "bestQuery": "gilera smash 110 r tuning motozuni",
+      "queries": [
+        {
+          "query": "gilera smash 110 r tuning motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/gilera-smash-110-r-tuning",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/gilera-smash-110-r-tuning"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/ika-slalom-110-full",
+      "bestPosition": 3,
+      "bestQuery": "ika slalom 110 full motozuni",
+      "queries": [
+        {
+          "query": "ika slalom 110 full motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/ika-slalom-110-full",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/ika-slalom-110-full"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/ika-slalom-110-base",
+      "bestPosition": 3,
+      "bestQuery": "ika slalom 110 base motozuni",
+      "queries": [
+        {
+          "query": "ika slalom 110 base motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/ika-slalom-110-base",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/ika-slalom-110-base"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-crono-110-eco",
+      "bestPosition": 2,
+      "bestQuery": "keller crono 110 eco motozuni",
+      "queries": [
+        {
+          "query": "keller crono 110 eco motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/keller-crono-110-eco",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/keller-crono-110-eco"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-crono-110-full",
+      "bestPosition": 4,
+      "bestQuery": "keller crono 110 full motozuni",
+      "queries": [
+        {
+          "query": "keller crono 110 full motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/keller-crono-110-full",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/keller-crono-110-full"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-ld-110-max-ad",
+      "bestPosition": 2,
+      "bestQuery": "mondial ld 110 max ad motozuni",
+      "queries": [
+        {
+          "query": "mondial ld 110 max ad motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/mondial-ld-110-max-ad",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-ld-110-max-ad"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-ld-110-max-rt",
+      "bestPosition": 2,
+      "bestQuery": "mondial ld 110 max rt motozuni",
+      "queries": [
+        {
+          "query": "mondial ld 110 max rt motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/mondial-ld-110-max-rt",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-ld-110-max-rt"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-ld-110-rt-automatica",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "mondial ld 110 rt automatica motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-ld-110-max-rt"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-ld-110-s-full",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "mondial ld 110 s full motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-ld-110-max-ad"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-qu-110-base",
+      "bestPosition": 5,
+      "bestQuery": "siam qu 110 base motozuni",
+      "queries": [
+        {
+          "query": "siam qu 110 base motozuni",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/motos/modelo/siam-qu-110-base",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/siam-qu-110-base"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-qu-110-full",
+      "bestPosition": 2,
+      "bestQuery": "siam qu 110 full motozuni",
+      "queries": [
+        {
+          "query": "siam qu 110 full motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/siam-qu-110-full",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/siam-qu-110-full"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-due-110-classic",
+      "bestPosition": 2,
+      "bestQuery": "zanella due 110 classic motozuni",
+      "queries": [
+        {
+          "query": "zanella due 110 classic motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-due-110-classic",
+          "totalOrganicResults": 7,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-due-110-classic"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zb-110-lt",
+      "bestPosition": 2,
+      "bestQuery": "zanella zb 110 lt motozuni",
+      "queries": [
+        {
+          "query": "zanella zb 110 lt motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-zb-110-lt",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-zb-110-lt"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zb-110-rt",
+      "bestPosition": 2,
+      "bestQuery": "zanella zb 110 rt motozuni",
+      "queries": [
+        {
+          "query": "zanella zb 110 rt motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-zb-110-rt",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-zb-110-rt"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-v8",
+      "bestPosition": 2,
+      "bestQuery": "motomel blitz 110 v8 motozuni",
+      "queries": [
+        {
+          "query": "motomel blitz 110 v8 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-v8",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-v8"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-dlx-110",
+      "bestPosition": 2,
+      "bestQuery": "motomel dlx 110 motozuni",
+      "queries": [
+        {
+          "query": "motomel dlx 110 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-dlx-110",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-dlx-110"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-full",
+      "bestPosition": 2,
+      "bestQuery": "motomel blitz 110 full motozuni",
+      "queries": [
+        {
+          "query": "motomel blitz 110 full motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-full",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-full"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-tuning",
+      "bestPosition": 3,
+      "bestQuery": "motomel blitz 110 tuning motozuni",
+      "queries": [
+        {
+          "query": "motomel blitz 110 tuning motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-tuning",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-tuning"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-automatica",
+      "bestPosition": 2,
+      "bestQuery": "motomel blitz 110 automatica motozuni",
+      "queries": [
+        {
+          "query": "motomel blitz 110 automatica motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-automatica",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-automatica"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-max-110",
+      "bestPosition": 2,
+      "bestQuery": "motomel max 110 motozuni",
+      "queries": [
+        {
+          "query": "motomel max 110 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-max-110",
+          "totalOrganicResults": 7,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-max-110"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-plus",
+      "bestPosition": 3,
+      "bestQuery": "motomel blitz 110 plus motozuni",
+      "queries": [
+        {
+          "query": "motomel blitz 110 plus motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-plus",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-plus"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-black",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motomel blitz 110 black motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-blitz-110-full"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-neo-nx-110",
+      "bestPosition": 2,
+      "bestQuery": "tvs neo nx 110 motozuni",
+      "queries": [
+        {
+          "query": "tvs neo nx 110 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/tvs-neo-nx-110",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/tvs-neo-nx-110"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-qu-cargo-110",
+      "bestPosition": 3,
+      "bestQuery": "siam qu cargo 110 motozuni",
+      "queries": [
+        {
+          "query": "siam qu cargo 110 motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/siam-qu-cargo-110",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/siam-qu-cargo-110"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-one-110",
+      "bestPosition": 4,
+      "bestQuery": "motomel blitz one 110 motozuni",
+      "queries": [
+        {
+          "query": "motomel blitz one 110 motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-blitz-one-110",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-blitz-one-110"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-125",
+      "bestPosition": 3,
+      "bestQuery": "bajaj rouser ns 125 motozuni",
+      "queries": [
+        {
+          "query": "bajaj rouser ns 125 motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-125",
+          "totalOrganicResults": 6,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-crono-125-tuning",
+      "bestPosition": 2,
+      "bestQuery": "keller crono 125 tuning motozuni",
+      "queries": [
+        {
+          "query": "keller crono 125 tuning motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/keller-crono-125-tuning",
+          "totalOrganicResults": 6,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/keller-crono-125-tuning"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-like-125",
+      "bestPosition": 2,
+      "bestQuery": "kymco like 125 motozuni",
+      "queries": [
+        {
+          "query": "kymco like 125 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/kymco-like-125",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/kymco-like-125"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-agility-125",
+      "bestPosition": 2,
+      "bestQuery": "kymco agility 125 motozuni",
+      "queries": [
+        {
+          "query": "kymco agility 125 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/kymco-agility-125",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/kymco-agility-125"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-agility-rs-125-naked",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "kymco agility rs 125 naked motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 7,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/kymco-agility-125"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-micare-125",
+      "bestPosition": 6,
+      "bestQuery": "kymco micare 125 motozuni",
+      "queries": [
+        {
+          "query": "kymco micare 125 motozuni",
+          "found": true,
+          "position": 6,
+          "matchedUrl": "https://motozuni.com/motos/modelo/kymco-micare-125",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 6,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/kymco-micare-125"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-rv-125",
+      "bestPosition": 2,
+      "bestQuery": "mondial rv 125 motozuni",
+      "queries": [
+        {
+          "query": "mondial rv 125 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/mondial-rv-125",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-rv-125"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-skua-125",
+      "bestPosition": 2,
+      "bestQuery": "motomel skua 125 motozuni",
+      "queries": [
+        {
+          "query": "motomel skua 125 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-skua-125",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-skua-125"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/sym-orbit-ii-125",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "sym orbit ii 125 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-ntorq-125",
+      "bestPosition": 2,
+      "bestQuery": "tvs ntorq 125 motozuni",
+      "queries": [
+        {
+          "query": "tvs ntorq 125 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/tvs-ntorq-125",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/tvs-ntorq-125"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-raider-125",
+      "bestPosition": 4,
+      "bestQuery": "tvs raider 125 motozuni",
+      "queries": [
+        {
+          "query": "tvs raider 125 motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/tvs-raider-125",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/tvs-raider-125"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zb-125-r",
+      "bestPosition": 5,
+      "bestQuery": "zanella zb 125 r motozuni",
+      "queries": [
+        {
+          "query": "zanella zb 125 r motozuni",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-zb-125-r",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-zb-125-r"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-due-125-r-sport",
+      "bestPosition": 9,
+      "bestQuery": "zanella due 125 r sport motozuni",
+      "queries": [
+        {
+          "query": "zanella due 125 r sport motozuni",
+          "found": true,
+          "position": 9,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-due-125-r-sport",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-due-125-r-sport"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zb-125-r-sport",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella zb 125 r sport motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-boxer-150-at",
+      "bestPosition": 4,
+      "bestQuery": "bajaj boxer 150 at motozuni",
+      "queries": [
+        {
+          "query": "bajaj boxer 150 at motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/bajaj-boxer-150-at",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/bajaj-boxer-150-at"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-tnt-15",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "benelli tnt 15 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-p150",
+      "bestPosition": 3,
+      "bestQuery": "bajaj rouser p150 motozuni",
+      "queries": [
+        {
+          "query": "bajaj rouser p150 motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/bajaj-rouser-p150",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/bajaj-rouser-p150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-expert-milano-150",
+      "bestPosition": 3,
+      "bestQuery": "corven expert milano 150 motozuni",
+      "queries": [
+        {
+          "query": "corven expert milano 150 motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/corven-expert-milano-150",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-expert-milano-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-150-r3",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "corven triax 150 r3 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-triax-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-hunter-150-rt",
+      "bestPosition": 3,
+      "bestQuery": "corven hunter 150 rt motozuni",
+      "queries": [
+        {
+          "query": "corven hunter 150 rt motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/corven-hunter-150-rt",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-hunter-150-rt"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-150",
+      "bestPosition": 2,
+      "bestQuery": "corven triax 150 motozuni",
+      "queries": [
+        {
+          "query": "corven triax 150 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/corven-triax-150",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-triax-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-hunter-150-full",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "corven hunter 150 full motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-hunter-150-rt"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-expert-150-dot",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "corven expert 150 dot motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-expert-milano-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-hunter-150-r2",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "corven hunter 150 r2 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 6,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-hunter-150-rt"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-sahel-150",
+      "bestPosition": 2,
+      "bestQuery": "gilera sahel 150 motozuni",
+      "queries": [
+        {
+          "query": "gilera sahel 150 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/gilera-sahel-150",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/gilera-sahel-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-duomo-150",
+      "bestPosition": 2,
+      "bestQuery": "gilera duomo 150 motozuni",
+      "queries": [
+        {
+          "query": "gilera duomo 150 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/gilera-duomo-150",
+          "totalOrganicResults": 7,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/gilera-duomo-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/ika-durban-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "ika durban 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/ika-spot-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "ika spot 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/ika-spot-150-full",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "ika spot 150 full motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keeway-rk-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "keeway rk 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-miracle-150",
+      "bestPosition": 8,
+      "bestQuery": "keller miracle 150 motozuni",
+      "queries": [
+        {
+          "query": "keller miracle 150 motozuni",
+          "found": true,
+          "position": 8,
+          "matchedUrl": "https://motozuni.com/motos/modelo/keller-miracle-150",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 8,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/keller-miracle-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-stratus-150",
+      "bestPosition": 2,
+      "bestQuery": "keller stratus 150 motozuni",
+      "queries": [
+        {
+          "query": "keller stratus 150 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/keller-stratus-150",
+          "totalOrganicResults": 7,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/keller-stratus-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-stratus-150-full",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "keller stratus 150 full motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/keller-stratus-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-sygnus-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "keller sygnus 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-md-150-allegro",
+      "bestPosition": 2,
+      "bestQuery": "mondial md 150 allegro motozuni",
+      "queries": [
+        {
+          "query": "mondial md 150 allegro motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/mondial-md-150-allegro",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-md-150-allegro"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-rd-150-ad",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "mondial rd 150 ad motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-rd-150-rt",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "mondial rd 150 rt motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-rd-150-classic"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-td-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "mondial td 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-rd-150-classic",
+      "bestPosition": 3,
+      "bestQuery": "mondial rd 150 classic motozuni",
+      "queries": [
+        {
+          "query": "mondial rd 150 classic motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/mondial-rd-150-classic",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-rd-150-classic"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-w-150-cafe-racer",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "mondial w 150 cafe racer motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-hd-150-custom",
+      "bestPosition": 2,
+      "bestQuery": "mondial hd 150 custom motozuni",
+      "queries": [
+        {
+          "query": "mondial hd 150 custom motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/mondial-hd-150-custom",
+          "totalOrganicResults": 10,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-hd-150-custom"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-md-150",
+      "bestPosition": 3,
+      "bestQuery": "mondial md 150 motozuni",
+      "queries": [
+        {
+          "query": "mondial md 150 motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/mondial-md-150",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-md-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/morbidelli-sc-150-re",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "morbidelli sc 150 re motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-skua-150-silver",
+      "bestPosition": 4,
+      "bestQuery": "motomel skua 150 silver motozuni",
+      "queries": [
+        {
+          "query": "motomel skua 150 silver motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-skua-150-silver",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-skua-150-silver"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-s2-150-base",
+      "bestPosition": 2,
+      "bestQuery": "motomel s2 150 base motozuni",
+      "queries": [
+        {
+          "query": "motomel s2 150 base motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-s2-150-base",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-s2-150-base"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-skua-150",
+      "bestPosition": 4,
+      "bestQuery": "motomel skua 150 motozuni",
+      "queries": [
+        {
+          "query": "motomel skua 150 motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-skua-150",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-skua-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-strato-euro-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motomel strato euro 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-strato-alpino-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motomel strato alpino 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-s2-150-full",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motomel s2 150 full motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 6,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-s2-150-base"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-victory-150",
+      "bestPosition": 3,
+      "bestQuery": "motomel victory 150 motozuni",
+      "queries": [
+        {
+          "query": "motomel victory 150 motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-victory-150",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-victory-150"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-trender-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "siam trender 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/siam-trender-150-desert"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-quirion-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "siam quirion 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-nomad-150",
+      "bestPosition": 7,
+      "bestQuery": "siam nomad 150 motozuni",
+      "queries": [
+        {
+          "query": "siam nomad 150 motozuni",
+          "found": true,
+          "position": 7,
+          "matchedUrl": "https://motozuni.com/motos/modelo/siam-nomad-150",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-trender-150-desert",
+      "bestPosition": 2,
+      "bestQuery": "siam trender 150 desert motozuni",
+      "queries": [
+        {
+          "query": "siam trender 150 desert motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/siam-trender-150-desert",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/siam-trender-150-desert"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-spirit-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "siam spirit 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-rx-150-z7",
+      "bestPosition": 2,
+      "bestQuery": "zanella rx 150 z7 motozuni",
+      "queries": [
+        {
+          "query": "zanella rx 150 z7 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-rx-150-z7",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-rx-150-z7"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-patagonian-150-st",
+      "bestPosition": 2,
+      "bestQuery": "zanella patagonian 150 st motozuni",
+      "queries": [
+        {
+          "query": "zanella patagonian 150 st motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-patagonian-150-st",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-patagonian-150-st"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-rx-150-z7-full",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella rx 150 z7 full motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-rx-150-z7"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-styler-150-rs",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella styler 150 rs motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-ceccato-150-r",
+      "bestPosition": 3,
+      "bestQuery": "zanella ceccato 150 r motozuni",
+      "queries": [
+        {
+          "query": "zanella ceccato 150 r motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-ceccato-150-r",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-ceccato-150-r"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-sapucai-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella sapucai 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-exclusive-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella exclusive 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-exclusive-150-edizione",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella exclusive 150 edizione motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-cruiser-x-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella cruiser x 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zt-150",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella zt 150 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zr-150-ohc",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella zr 150 ohc motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-super-8",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "kymco super 8 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/suzuki-gixxer-150i",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "suzuki gixxer 150i motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 7,
+          "domainBestUrl": "https://motozuni.com/motos/suzuki"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-rtr-160-4v",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "tvs rtr 160 4v motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-160",
+      "bestPosition": 5,
+      "bestQuery": "bajaj rouser ns 160 motozuni",
+      "queries": [
+        {
+          "query": "bajaj rouser ns 160 motozuni",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-160",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-160"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-agility-city-200i",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "kymco agility city 200i motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-like-200i",
+      "bestPosition": 2,
+      "bestQuery": "kymco like 200i motozuni",
+      "queries": [
+        {
+          "query": "kymco like 200i motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/kymco-like-200i",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/kymco-like-200i"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/sym-jet-14-200",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "sym jet 14 200 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-victoria-175",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "siam victoria 175 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-cruiser-x1",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella cruiser x1 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 8,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-cruiser-200-adv-gt",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella cruiser 200 adv gt motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-180-s",
+      "bestPosition": 7,
+      "bestQuery": "benelli 180 s motozuni",
+      "queries": [
+        {
+          "query": "benelli 180 s motozuni",
+          "found": true,
+          "position": 7,
+          "matchedUrl": "https://motozuni.com/motos/modelo/benelli-180-s",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 7,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/benelli-180-s"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-200",
+      "bestPosition": 3,
+      "bestQuery": "corven triax 200 motozuni",
+      "queries": [
+        {
+          "query": "corven triax 200 motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/corven-triax-200",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-triax-200"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smx-200-adventure",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "gilera smx 200 adventure motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keeway-k-light-202",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "keeway k light 202 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-miracle-200",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "keller miracle 200 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-steppa-200",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "siam steppa 200 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-tenax-200",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "siam tenax 200 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-rtr-200-4v-carb",
+      "bestPosition": 1,
+      "bestQuery": "tvs rtr 200 4v carb motozuni",
+      "queries": [
+        {
+          "query": "tvs rtr 200 4v carb motozuni",
+          "found": true,
+          "position": 1,
+          "matchedUrl": "https://motozuni.com/motos/modelo/tvs-rtr-200-4v-carb",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 1,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/tvs-rtr-200-4v-carb"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-rtr-200-4v-fi",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "tvs rtr 200 4v fi motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/tvs-rtr-200-4v-carb"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zr-200-ohc",
+      "bestPosition": 3,
+      "bestQuery": "zanella zr 200 ohc motozuni",
+      "queries": [
+        {
+          "query": "zanella zr 200 ohc motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-zr-200-ohc",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-zr-200-ohc"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-z-max-200",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella z max 200 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-sirius-190",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motomel sirius 190 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-200",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "bajaj rouser ns 200 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-200-fi",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "bajaj rouser ns 200 fi motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-200"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-saltus-200",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "siam saltus 200 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-txr-250-l",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "corven triax txr 250 l motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 6,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-triax-250-r3"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-250-r3",
+      "bestPosition": 2,
+      "bestQuery": "corven triax 250 r3 motozuni",
+      "queries": [
+        {
+          "query": "corven triax 250 r3 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/corven-triax-250-r3",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-triax-250-r3"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-250-adventure",
+      "bestPosition": 5,
+      "bestQuery": "corven triax 250 adventure motozuni",
+      "queries": [
+        {
+          "query": "corven triax 250 adventure motozuni",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/motos/modelo/corven-triax-250-adventure",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-triax-250-adventure"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smx-250-adventure",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "gilera smx 250 adventure motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 6,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-td-250",
+      "bestPosition": 2,
+      "bestQuery": "mondial td 250 motozuni",
+      "queries": [
+        {
+          "query": "mondial td 250 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/mondial-td-250",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-td-250"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-skua-250",
+      "bestPosition": 3,
+      "bestQuery": "motomel skua 250 motozuni",
+      "queries": [
+        {
+          "query": "motomel skua 250 motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-skua-250",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-skua-250"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-xmm-250",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "motomel xmm 250 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-skua-250-adventure",
+      "bestPosition": 4,
+      "bestQuery": "motomel skua 250 adventure motozuni",
+      "queries": [
+        {
+          "query": "motomel skua 250 adventure motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/motomel-skua-250-adventure",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/motomel-skua-250-adventure"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zr-250-ohc",
+      "bestPosition": 4,
+      "bestQuery": "zanella zr 250 ohc motozuni",
+      "queries": [
+        {
+          "query": "zanella zr 250 ohc motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-zr-250-ohc",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-zr-250-ohc"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-ceccato-x-250",
+      "bestPosition": 9,
+      "bestQuery": "zanella ceccato x 250 motozuni",
+      "queries": [
+        {
+          "query": "zanella ceccato x 250 motozuni",
+          "found": true,
+          "position": 9,
+          "matchedUrl": "https://motozuni.com/motos/modelo/zanella-ceccato-x-250",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/zanella-ceccato-x-250"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-g-force-250",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella g force 250 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-dominar-d250",
+      "bestPosition": 2,
+      "bestQuery": "bajaj dominar d250 motozuni",
+      "queries": [
+        {
+          "query": "bajaj dominar d250 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/bajaj-dominar-d250",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/bajaj-dominar-d250"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-n250",
+      "bestPosition": 2,
+      "bestQuery": "bajaj rouser n250 motozuni",
+      "queries": [
+        {
+          "query": "bajaj rouser n250 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/bajaj-rouser-n250",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/bajaj-rouser-n250"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-leoncino-250",
+      "bestPosition": 2,
+      "bestQuery": "benelli leoncino 250 motozuni",
+      "queries": [
+        {
+          "query": "benelli leoncino 250 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/benelli-leoncino-250",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/benelli-leoncino-250"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-trk-251",
+      "bestPosition": 2,
+      "bestQuery": "benelli trk 251 motozuni",
+      "queries": [
+        {
+          "query": "benelli trk 251 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/benelli-trk-251",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/benelli-trk-251"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-250-touring",
+      "bestPosition": 2,
+      "bestQuery": "corven triax 250 touring motozuni",
+      "queries": [
+        {
+          "query": "corven triax 250 touring motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/corven-triax-250-touring",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/corven-triax-250-touring"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-hd-250",
+      "bestPosition": 2,
+      "bestQuery": "mondial hd 250 motozuni",
+      "queries": [
+        {
+          "query": "mondial hd 250 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/mondial-hd-250",
+          "totalOrganicResults": 7,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/mondial-hd-250"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-quasar-250",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "keller quasar 250 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-twins-roads-250",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "siam twins roads 250 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/sym-citycom-s-300i",
+      "bestPosition": 1,
+      "bestQuery": "sym citycom s 300i motozuni",
+      "queries": [
+        {
+          "query": "sym citycom s 300i motozuni",
+          "found": true,
+          "position": 1,
+          "matchedUrl": "https://motozuni.com/motos/modelo/sym-citycom-s-300i",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 1,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/sym-citycom-s-300i"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/sym-joyride-300i",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "sym joyride 300i motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-cruiser-300-adv-extreme",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella cruiser 300 adv extreme motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/cfmoto-nk-300",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "cfmoto nk 300 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/cfmoto-cl-x-300-heritage",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "cfmoto cl x 300 heritage motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-rz-300-cfmoto",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella rz 300 cfmoto motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keeway-v-cruise-302-c",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "keeway v cruise 302 c motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/morbidelli-n300",
+      "bestPosition": 6,
+      "bestQuery": "morbidelli n300 motozuni",
+      "queries": [
+        {
+          "query": "morbidelli n300 motozuni",
+          "found": true,
+          "position": 6,
+          "matchedUrl": "https://motozuni.com/motos/modelo/morbidelli-n300",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 6,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/morbidelli-n300"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-302-s",
+      "bestPosition": 5,
+      "bestQuery": "benelli 302 s motozuni",
+      "queries": [
+        {
+          "query": "benelli 302 s motozuni",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/motos/modelo/benelli-302-s",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/benelli-302-s"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-rr-310",
+      "bestPosition": 5,
+      "bestQuery": "tvs rr 310 motozuni",
+      "queries": [
+        {
+          "query": "tvs rr 310 motozuni",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/motos/modelo/tvs-rr-310",
+          "totalOrganicResults": 7,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/tvs-rr-310"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-dominar-d400-ug",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "bajaj dominar d400 ug motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-400z",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "bajaj rouser ns 400z motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-imperiale-400",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "benelli imperiale 400 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-vector-400",
+      "bestPosition": 5,
+      "bestQuery": "siam vector 400 motozuni",
+      "queries": [
+        {
+          "query": "siam vector 400 motozuni",
+          "found": true,
+          "position": 5,
+          "matchedUrl": "https://motozuni.com/motos/modelo/siam-vector-400",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 5,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/siam-vector-400"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/jawa-daytona-400-sidecar",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "jawa daytona 400 sidecar motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 7,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/cfmoto-nk-400",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "cfmoto nk 400 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-rz-400-cfmoto",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella rz 400 cfmoto motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/morbidelli-m502n",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "morbidelli m502n motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-motori-rtz-500",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella motori rtz 500 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-ceccato-roadster-500",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella ceccato roadster 500 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-502-c",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "benelli 502 c motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 10,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-trk-502",
+      "bestPosition": 2,
+      "bestQuery": "benelli trk 502 motozuni",
+      "queries": [
+        {
+          "query": "benelli trk 502 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/benelli-trk-502",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/benelli-trk-502"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-trk-502-x",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "benelli trk 502 x motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/benelli-trk-502"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-leoncino-500",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "benelli leoncino 500 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": 7,
+          "domainBestUrl": "https://motozuni.com/motos/benelli"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/sym-maxsym-tl-508",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "sym maxsym tl 508 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-tnt-600i",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "benelli tnt 600i motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 9,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/benelli-tnt-15"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/cfmoto-mt-650",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "cfmoto mt 650 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-mt-650-cfmoto",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella mt 650 cfmoto motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-trk-702",
+      "bestPosition": 6,
+      "bestQuery": "benelli trk 702 motozuni",
+      "queries": [
+        {
+          "query": "benelli trk 702 motozuni",
+          "found": true,
+          "position": 6,
+          "matchedUrl": "https://motozuni.com/motos/modelo/benelli-trk-702",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/benelli-trk-702-x"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-trk-702-x",
+      "bestPosition": 3,
+      "bestQuery": "benelli trk 702 x motozuni",
+      "queries": [
+        {
+          "query": "benelli trk 702 x motozuni",
+          "found": true,
+          "position": 3,
+          "matchedUrl": "https://motozuni.com/motos/modelo/benelli-trk-702-x",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 3,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/benelli-trk-702-x"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-752-s",
+      "bestPosition": 4,
+      "bestQuery": "benelli 752 s motozuni",
+      "queries": [
+        {
+          "query": "benelli 752 s motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/benelli-752-s",
+          "totalOrganicResults": 8,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/benelli-752-s"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-leoncino-800",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "benelli leoncino 800 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-dax-70",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "mondial dax 70 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 8,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-dx-70",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "corven dx 70 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-vc-70",
+      "bestPosition": 2,
+      "bestQuery": "gilera vc 70 motozuni",
+      "queries": [
+        {
+          "query": "gilera vc 70 motozuni",
+          "found": true,
+          "position": 2,
+          "matchedUrl": "https://motozuni.com/motos/modelo/gilera-vc-70",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 2,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/gilera-vc-70"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-expert-80",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "corven expert 80 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": null,
+          "domainBestUrl": null
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-hot-90",
+      "bestPosition": null,
+      "bestQuery": null,
+      "queries": [
+        {
+          "query": "zanella hot 90 motozuni",
+          "found": false,
+          "position": null,
+          "matchedUrl": null,
+          "totalOrganicResults": 9,
+          "domainBestPosition": 6,
+          "domainBestUrl": "https://motozuni.com/"
+        }
+      ]
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/suzuki-ax-100",
+      "bestPosition": 4,
+      "bestQuery": "suzuki ax 100 motozuni",
+      "queries": [
+        {
+          "query": "suzuki ax 100 motozuni",
+          "found": true,
+          "position": 4,
+          "matchedUrl": "https://motozuni.com/motos/modelo/suzuki-ax-100",
+          "totalOrganicResults": 9,
+          "domainBestPosition": 4,
+          "domainBestUrl": "https://motozuni.com/motos/modelo/suzuki-ax-100"
+        }
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "url": "https://motozuni.com/motos/siam",
+      "previous": 9,
+      "current": null,
+      "change": null,
+      "status": "lost"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-caba/palermo",
+      "previous": null,
+      "current": 6,
+      "change": null,
+      "status": "entered"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/motozuni-bajaj",
+      "previous": 5,
+      "current": null,
+      "change": null,
+      "status": "lost"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-energy-110-tuning",
+      "previous": 2,
+      "current": null,
+      "change": null,
+      "status": "lost"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smash-110-vs-full",
+      "previous": 2,
+      "current": null,
+      "change": null,
+      "status": "lost"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-crono-110-eco",
+      "previous": null,
+      "current": 2,
+      "change": null,
+      "status": "entered"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-ld-110-rt-automatica",
+      "previous": 2,
+      "current": null,
+      "change": null,
+      "status": "lost"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-tnt-15",
+      "previous": 10,
+      "current": null,
+      "change": null,
+      "status": "lost"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-duomo-150",
+      "previous": null,
+      "current": 2,
+      "change": null,
+      "status": "entered"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-rd-150-classic",
+      "previous": null,
+      "current": 3,
+      "change": null,
+      "status": "entered"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-like-200i",
+      "previous": null,
+      "current": 2,
+      "change": null,
+      "status": "entered"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-dx-70",
+      "previous": 3,
+      "current": null,
+      "change": null,
+      "status": "lost"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/vicente-lopez",
+      "previous": 2,
+      "current": 5,
+      "change": -3,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/la-plata",
+      "previous": 7,
+      "current": 9,
+      "change": -2,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-due-110-classic",
+      "previous": 4,
+      "current": 2,
+      "change": 2,
+      "status": "improved"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-160",
+      "previous": 3,
+      "current": 5,
+      "change": -2,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/morbidelli-n300",
+      "previous": 4,
+      "current": 6,
+      "change": -2,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-rr-310",
+      "previous": 3,
+      "current": 5,
+      "change": -2,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/sorteo",
+      "previous": 2,
+      "current": 1,
+      "change": 1,
+      "status": "improved"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/luis-guillon",
+      "previous": 4,
+      "current": 3,
+      "change": 1,
+      "status": "improved"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/san-martin",
+      "previous": 2,
+      "current": 3,
+      "change": -1,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/san-miguel",
+      "previous": 2,
+      "current": 3,
+      "change": -1,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-boxer-ct-100",
+      "previous": 4,
+      "current": 5,
+      "change": -1,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-automatica",
+      "previous": 3,
+      "current": 2,
+      "change": 1,
+      "status": "improved"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-one-110",
+      "previous": 3,
+      "current": 4,
+      "change": -1,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-ns-125",
+      "previous": 2,
+      "current": 3,
+      "change": -1,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-micare-125",
+      "previous": 5,
+      "current": 6,
+      "change": -1,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zb-125-r",
+      "previous": 6,
+      "current": 5,
+      "change": 1,
+      "status": "improved"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-rx-150-z7",
+      "previous": 3,
+      "current": 2,
+      "change": 1,
+      "status": "improved"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-180-s",
+      "previous": 6,
+      "current": 7,
+      "change": -1,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-200",
+      "previous": 2,
+      "current": 3,
+      "change": -1,
+      "status": "worsened"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-trk-502",
+      "previous": 3,
+      "current": 2,
+      "change": 1,
+      "status": "improved"
+    },
+    {
+      "url": "https://motozuni.com",
+      "previous": 1,
+      "current": 1,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/credito-dni",
+      "previous": 7,
+      "current": 7,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/cuenta-dni",
+      "previous": 9,
+      "current": 9,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/corven",
+      "previous": 8,
+      "current": 8,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/tvs",
+      "previous": 9,
+      "current": 9,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-oeste",
+      "previous": 7,
+      "current": 7,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/tigre",
+      "previous": 5,
+      "current": 5,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/avellaneda",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/lanus-oeste",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/lomas-de-zamora",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/monte-grande",
+      "previous": 1,
+      "current": 1,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/san-fernando",
+      "previous": 5,
+      "current": 5,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-oeste/san-justo",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/sarandi",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-sur/quilmes-centro",
+      "previous": 1,
+      "current": 1,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/sucursales/zona-norte/campana",
+      "previous": 6,
+      "current": 6,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-mirage-110-rt",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-mirage-110-ad",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smash-110-automatica",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smash-110-tuning",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-smash-110-r-tuning",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/ika-slalom-110-full",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/ika-slalom-110-base",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-crono-110-full",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-ld-110-max-ad",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-ld-110-max-rt",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-qu-110-base",
+      "previous": 5,
+      "current": 5,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-qu-110-full",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zb-110-lt",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zb-110-rt",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-v8",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-dlx-110",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-full",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-tuning",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-max-110",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-blitz-110-plus",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-neo-nx-110",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-qu-cargo-110",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-crono-125-tuning",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-like-125",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/kymco-agility-125",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-rv-125",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-skua-125",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-ntorq-125",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-raider-125",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-due-125-r-sport",
+      "previous": 9,
+      "current": 9,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-boxer-150-at",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-p150",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-expert-milano-150",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-hunter-150-rt",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-150",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-sahel-150",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-miracle-150",
+      "previous": 8,
+      "current": 8,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/keller-stratus-150",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-md-150-allegro",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-hd-150-custom",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-md-150",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-skua-150-silver",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-s2-150-base",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-skua-150",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-victory-150",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-nomad-150",
+      "previous": 7,
+      "current": 7,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-trender-150-desert",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-patagonian-150-st",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-ceccato-150-r",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/tvs-rtr-200-4v-carb",
+      "previous": 1,
+      "current": 1,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zr-200-ohc",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-250-r3",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-250-adventure",
+      "previous": 5,
+      "current": 5,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-td-250",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-skua-250",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/motomel-skua-250-adventure",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-zr-250-ohc",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/zanella-ceccato-x-250",
+      "previous": 9,
+      "current": 9,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-dominar-d250",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/bajaj-rouser-n250",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-leoncino-250",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-trk-251",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/corven-triax-250-touring",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/mondial-hd-250",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/sym-citycom-s-300i",
+      "previous": 1,
+      "current": 1,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-302-s",
+      "previous": 5,
+      "current": 5,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/siam-vector-400",
+      "previous": 5,
+      "current": 5,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-trk-702",
+      "previous": 6,
+      "current": 6,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-trk-702-x",
+      "previous": 3,
+      "current": 3,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/benelli-752-s",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/gilera-vc-70",
+      "previous": 2,
+      "current": 2,
+      "change": 0,
+      "status": "stable"
+    },
+    {
+      "url": "https://motozuni.com/motos/modelo/suzuki-ax-100",
+      "previous": 4,
+      "current": 4,
+      "change": 0,
+      "status": "stable"
+    }
+  ]
+}
